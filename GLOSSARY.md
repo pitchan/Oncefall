@@ -33,6 +33,12 @@ _Éviter_: Combo, synergie
 **Événement public**:
 Objectif commun qui surgit à un endroit du monde et qu'on rejoint sans former de groupe.
 
+**Livre d'académie**:
+Livre reçu à l'inscription, qui montre l'arbre de talents : les voies et les sorts accessibles selon les caractéristiques.
+
+**Atelier**:
+Lieu équipé d'une machine où un joueur transforme une ressource, par exemple découper du bois.
+
 **Villageois**:
 L'état de départ de tout personnage, avant d'avoir une classe.
 
@@ -41,7 +47,7 @@ Aptitude d'un personnage, comme la force, l'adresse, l'esprit ou l'intelligence,
 _Éviter_: Compétence, statistique, niveau
 
 **Rôle**:
-La place tenue dans un groupe : protecteur (encaisse), soigneur ou attaquant (dégâts). Un donjon demande les trois, c'est la Sainte Trinité.
+La place tenue dans un groupe : protecteur (encaisse), soigneur ou attaquant (dégâts). Les gros monstres et les boss demandent les trois, c'est la Sainte Trinité.
 
 **Classe**:
 Titre que ses sorts appris donnent à un personnage, comme illusionniste ou nécromancien, à l'intérieur de la famille de son académie. Il change quand les sorts changent. Deux personnages de même classe n'ont pas forcément les mêmes sorts.

@@ -56,6 +56,20 @@ Les mots du jeu sont définis dans [GLOSSARY.md](../GLOSSARY.md). Les idées d'o
 - Rangs de G à S : la reconnaissance, pas la puissance. Les artisans ont leurs rangs.
 - Progression contre l'environnement et contre les joueurs ; certaines choses ne s'obtiennent que d'un côté.
 
+### Les débuts
+
+- Un débutant est accompagné par un parcours dans le jeu : une petite quête et de petites actions.
+- Le parcours montre les caractéristiques, la recherche de sa classe et où en changer.
+- Il montre l'artisanat (quoi ramasser, quoi fabriquer, avec quelle machine) et où faire les choses.
+- Montures à louer au début : peu chères, pas très rapides, à rendre à n'importe quelle borne. Abandonnée, la monture rentre seule après un moment, avec un supplément. Des montures à soi s'achètent plus tard.
+- Le débutant essaie les trois académies avant de s'inscrire, puis signe un document quand son choix est fixé.
+- À l'inscription, il reçoit un livre avec un arbre de talents : des voies et des sorts selon ses caractéristiques.
+- Le parcours peut être passé pour un nouveau personnage.
+- Les machines du village des débutants sont libres et gratuites.
+- Réussite du parcours : un ami qui n'a jamais entendu les règles le termine sans poser de question.
+- Une caractéristique suffisante permet d'apprendre un sort : à la salle d'entraînement, par des quêtes, des donjons, ou un croisement de plusieurs.
+- Aucune règle à lire avant de jouer ; ensuite, beaucoup reste à découvrir seul.
+
 ### Entre joueurs
 
 - Duels, arènes et zones de conflit : attaque autorisée.
@@ -86,7 +100,7 @@ Chaque étape se termine par quelque chose que deux personnes au moins peuvent e
 | # | Étape | À la fin, on peut |
 |---|---|---|
 | 1a | La promenade, le socle | Se voir à deux sur un terrain nu et abattre un arbre qui reste à terre |
-| 1b | La promenade, le monde | Parcourir forêt, village et ruines, avec animaux, jour, nuit et météo |
+| 1b | La promenade, le monde | Parcourir forêt, village et ruines, avec animaux, jour, nuit et météo ; faire découper son bois à l'atelier |
 | 2 | Le premier combat | Viser, esquiver, bloquer un monstre, avec les deux sorts de départ et un enchaînement |
 | 3 | L'enquête | Suivre des indices et comprendre ce qui s'est passé |
 | 4 | Devenir quelqu'un | Développer ses caractéristiques, rejoindre une académie, gagner un rang |
@@ -178,9 +192,13 @@ Gardée : dans une étape, ou valable pour tout le jeu. Reportée : non planifi�
 | 73 | Contenu pour jouer seul : artisanat, commerce, farm | Gardée, 5 |
 | 74 | Analyser un monstre de groupe tué en solo | Gardée, 6 |
 | 75 | Six académies, trois ouvertes d'abord | Gardée, 4 puis après |
+| 76 | Débutant accompagné par un parcours dans le jeu | Gardée, dès 4 |
+| 77 | Chemin d'artisanat pour le débutant | Gardée : découpe de bois à 1b, le reste à 5 |
+| 78 | Montures louées, puis achetées | Gardée, étape à fixer |
 
 ## En attente
 
 - Rang d'assassin, comme style de jeu : à décider après avoir vu de vrais joueurs.
 - Changer complètement de voie.
+- L'arbre de talents du livre d'académie : à développer. Ses voies guident sans enfermer, puisque le titre de classe découle des sorts appris.
 - Batailles à 200 en visée et esquive : à mesurer avant de les promettre.

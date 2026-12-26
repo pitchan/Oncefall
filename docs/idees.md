@@ -113,6 +113,19 @@ Dans EverQuest II, tout un éventail de magies différentes :
 - invocateur ;
 - mage de zone.
 
+## Les débuts d'un joueur
+
+C'est très important pour moi : un débutant est accompagné.
+
+- Un parcours intuitif dans le jeu, avec une petite quête et de petites actions.
+- Il montre comment les caractéristiques évoluent, comment trouver sa classe et où l'on peut en changer.
+- Il montre aussi l'artisanat : quoi ramasser, quoi fabriquer, avec quelle machine.
+- Il permet de voir où l'on peut faire les choses.
+- Une toute petite partie de l'artisanat vient tôt : un atelier de découpe du bois, avec son interface, très simple.
+- Des montures à louer au début, comme des Vélib : pas chères, pas très rapides, à rendre. Plus tard, on achète ses propres montures.
+- Personne ne doit avoir à lire des pages de règles.
+- Ensuite, beaucoup de choses restent à découvrir seul.
+
 ## Les mercenaires
 
 - Un endroit où s'inscrire pour aider des groupes là où ils ont absolument besoin de renfort pour gagner.
